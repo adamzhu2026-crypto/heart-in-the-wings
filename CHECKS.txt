@@ -1,0 +1,69 @@
+Blender 4.5.18 LTS | EEVEE | Windows x64 / 2026-12-30
+blender -b --factory-startup --disable-autoexec 01_project/SUITE.blend --python-exit-code 13 -t 3 --python 01_project/verify.py -- images
+PASS 01 timeline and units
+SETTINGS PNG 16 RGB 1280 720 100 BLENDER_EEVEE_NEXT 32 Standard //..\04_render\SH01\####
+PASS 02 RGB16 and EEVEE settings
+PASS 03 self contained and keyed
+PASS 04 bound cameras vs shotlist
+PASS 05 two independent animated 15-bone performers
+CONTACT 347 max gap mm 0.0009834766387939453 released min 0.6760456784694892
+JOINTS 7680 2.6640169519254187e-06 0.10099784284830093 0.22344347834587097 feet variance 4.663546064872762e-07 slip dx / drop dz 0.4169999212026596 0.2773815989494324 hip hinge 1.3657139822709083e-07
+MOTION [1.5884242057800293, 3.009645700454712, 4.4308671951293945] [12, 0, 0, 12] 2263 162
+FRAME 480 (0.1830580234527588, 320, 'JUNE.R') (0.16263166069984436, 387) (0.17748135328292847, 60, 'VEGA')
+PASS 06 joints and shoe anchors, 480 frames
+PASS 07 pair of palm anchors f193-384 and second f207-361, then separate
+PASS 08 same playing card carries the sliding shoe then lifts
+PASS 09 fall, counterweight, recovery and final bow
+PASS 10 three suspended orbits and the two bursts
+PASS 11 bound cameras, grips, heads and sliding card in frame
+GRIP 347 pairs max surface point gap mm 0.001012362632189696 vs anchor mm 0.00013657139822709083
+SUPPORT 134 presentations worst m / frame (7.771494871619522e-07, 10) min deck (0.0, 115) corner margin (0.036671463400125504, 382)
+ACTING 1916 consecutive steps max wrist degrees (15.420489021410573, 183, 'VEGA . grip.L')
+PASS 12 opposing glove mesh vertices under load
+PASS 13 card root on glove, above deck and in frame during flight
+PASS 14 continuous wrist rotation across all frame pairs
+ACTING weighted parts 24 portraits 2 upper lids 4
+PASS 15 skinned tailoring and editable expressions
+PASS 16 480 numbered RGB16 PNG frames
+VERIFIED SUITE
+-- test-short [expected exit code 13]
+RuntimeError: 01 timeline and units
+-- test-format [expected exit code 13]
+RuntimeError: 02 RGB16 and EEVEE settings
+-- test-cut [expected exit code 13]
+RuntimeError: 04 bound cameras vs shotlist
+-- test-card [expected exit code 13]
+RuntimeError: 08 same playing card carries the sliding shoe then lifts
+-- test-step [expected exit code 13]
+RuntimeError: 06 joints and shoe anchors, 480 frames
+-- test-hand [expected exit code 13]
+RuntimeError: 06 joints and shoe anchors, 480 frames
+-- test-fall [expected exit code 13]
+RuntimeError: 09 fall, counterweight, recovery and final bow
+-- test-mobile [expected exit code 13]
+RuntimeError: 10 three suspended orbits and the two bursts
+-- test-glove [expected exit code 13]
+RuntimeError: 12 opposing glove mesh vertices under load
+-- test-wrist [expected exit code 13]
+RuntimeError: 12 opposing glove mesh vertices under load
+
+FFmpeg 7.1
+python 05_edit/encode.py ffmpeg
+DECODE SUITE.mp4 1280 480 20.0 s 10465110
+DECODE SH01_proxy.mp4 640 60 2.5 s 135563
+SHEET SH01 ['0001.png', '0030.png', '0060.png']
+DECODE SH02_proxy.mp4 640 60 2.5 s 150619
+SHEET SH02 ['0061.png', '0090.png', '0120.png']
+DECODE SH03_proxy.mp4 640 60 2.5 s 71740
+SHEET SH03 ['0121.png', '0150.png', '0180.png']
+DECODE SH04_proxy.mp4 640 60 2.5 s 112684
+SHEET SH04 ['0181.png', '0210.png', '0240.png']
+DECODE SH05_proxy.mp4 640 60 2.5 s 129724
+SHEET SH05 ['0241.png', '0270.png', '0300.png']
+DECODE SH06_proxy.mp4 640 60 2.5 s 129470
+SHEET SH06 ['0301.png', '0330.png', '0360.png']
+DECODE SH07_proxy.mp4 640 60 2.5 s 139063
+SHEET SH07 ['0361.png', '0390.png', '0420.png']
+DECODE SH08_proxy.mp4 640 60 2.5 s 176060
+SHEET SH08 ['0421.png', '0450.png', '0480.png']
+FINISHED

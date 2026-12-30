@@ -1,0 +1,9 @@
+shot,name,frame_in,frame_out,frames,camera,lens_in_mm,lens_out_mm
+SH01,Concert of hearts,1,60,60,CAM_SH01,40.7,52.6
+SH02,Vanishing ace,61,120,60,CAM_SH02,50.1,43.9
+SH03,A slippery step,121,180,60,CAM_SH03,51.4,41.9
+SH04,Catch him,181,240,60,CAM_SH04,43.8,45.2
+SH05,Four hands,241,300,60,CAM_SH05,53.7,55.1
+SH06,Counterweight,301,360,60,CAM_SH06,44.8,42.5
+SH07,The return,361,420,60,CAM_SH07,42.5,47.7
+SH08,Bow together,421,480,60,CAM_SH08,45.1,39.9
